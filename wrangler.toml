@@ -9,7 +9,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "tenminmail"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "ca7aea99-1d29-4874-b0ff-285e4d33a4c0"
 
 [vars]
 # Replace with the domain you own and have connected to Cloudflare DNS.
