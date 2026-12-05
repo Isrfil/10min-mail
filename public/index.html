@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101225">
+  <title>10Min Mail — Temporary Email</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-icon">✉</span> 10Min<span>Mail</span></a>
+    <span class="privacy"><i></i> Private · Temporary · Free</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> YOUR INSTANT INBOX</div>
+      <h1>Get a temporary email.<br><em>Keep your inbox clean.</em></h1>
+      <p class="subtitle">Create a disposable email address in seconds. No signup, no hassle.</p>
+    </section>
+
+    <section class="mail-card">
+      <div class="card-top"><div><span class="small-label">YOUR TEMPORARY EMAIL ADDRESS</span><div class="status"><b></b> Active inbox</div></div><div class="timer-wrap"><span>EXPIRES IN</span><strong id="timer">10:00</strong></div></div>
+      <div class="address-row">
+        <div class="mail-icon">＠</div>
+        <div class="address" id="address">Generate an email to get started</div>
+        <button id="copyBtn" class="copy-btn" disabled>▢ <span>Copy</span></button>
+      </div>
+      <div class="actions"><button id="newBtn" class="primary">✦ Generate email</button><button id="refreshBtn" class="secondary" disabled>↻ Refresh inbox</button></div>
+      <div id="notice" class="notice" role="status">Your temporary inbox will be ready here.</div>
+    </section>
+
+    <section class="inbox-card">
+      <div class="inbox-head"><div><h2>Inbox <span id="count">0</span></h2><p>Messages sent to your temporary address appear here.</p></div><button id="reloadBtn" class="icon-btn" title="Refresh" disabled>↻</button></div>
+      <div id="messages" class="empty"><div class="empty-icon">✉</div><strong>Your inbox is empty</strong><span>Waiting for incoming emails…</span></div>
+      <div id="reader" class="reader hidden"></div>
+    </section>
+
+    <section class="features">
+      <div><span>⌁</span><b>Instant & easy</b><p>Generate an address in one click.</p></div>
+      <div><span>◷</span><b>Auto expires</b><p>Your inbox lasts for 10 minutes.</p></div>
+      <div><span>♧</span><b>No registration</b><p>No account or personal details needed.</p></div>
+    </section>
+    <footer>10Min Mail · Temporary email for privacy. <small>Do not use for sensitive accounts or confidential information.</small></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
